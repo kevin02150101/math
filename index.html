@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework vs. Social Media Usage Survey</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>Homework vs. Social Media Usage Survey</h1>
+            <p class="subtitle">Exploring how students balance time between academics and social media</p>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#research-question">Research Question & Design</a></li>
+                    <li><a href="#data-collection">Data Collection</a></li>
+                    <li><a href="#data-analysis">Data Analysis</a></li>
+                    <li><a href="#key-insights">Key Insights</a></li>
+                    <li><a href="#conclusions">Conclusions</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="research-question" class="section">
+        <div class="container">
+            <h2><i class="fas fa-question-circle"></i> Research Question & Design</h2>
+            <div class="card">
+                <h3>Research Question</h3>
+                <p>This study aims to investigate: <strong>How does social media usage affect students' time management and efficiency in completing homework?</strong> In today's digital age, understanding how these two time-consuming activities influence each other is crucial for improving learning outcomes.</p>
+                
+                <h3>Research Design</h3>
+                <p>We designed a survey questionnaire with four key questions to assess students' habits regarding homework and social media use:</p>
+                <ol>
+                    <li>How many hours per day, on average, do you spend on homework?</li>
+                    <li>How many hours per day, on average, do you spend on social media?</li>
+                    <li>Do you use social media while doing homework?</li>
+                    <li>How many minutes do you spend on social media before starting your homework?</li>
+                </ol>
+                
+                <h3>Potential Sources of Bias and Their Mitigation</h3>
+                <p>We considered and addressed the following potential biases:</p>
+                <ul>
+                    <li><strong>Self-reporting bias</strong>: Students might underestimate social media usage time or overestimate study time. To reduce this bias, we emphasized anonymity and the importance of honest answers in the survey instructions.</li>
+                    <li><strong>Sample selection bias</strong>: Participating students might not represent the broader student population. We attempted to collect data from different classes and grade levels to obtain a more representative sample.</li>
+                    <li><strong>Question design bias</strong>: The wording of questions might influence responses. We used clear, neutral language and avoided leading questions.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    
+    <section id="data-collection" class="section bg-light">
+        <div class="container">
+            <h2><i class="fas fa-clipboard-list"></i> Data Collection</h2>
+            <div class="card">
+                <h3>Collection Method</h3>
+                <p>We collected data using an anonymous online survey questionnaire through the following process:</p>
+                <ol>
+                    <li>Designed and created a Google Forms questionnaire with 4 key questions and multiple-choice answers.</li>
+                    <li>Distributed the survey link to students via the school email system.</li>
+                    <li>Gave students one week to complete the questionnaire.</li>
+                    <li>Collected and organized response data for analysis.</li>
+                </ol>
+                
+                <h3>Bias Reduction Measures</h3>
+                <ul>
+                    <li>Ensured questionnaire anonymity to improve response truthfulness.</li>
+                    <li>Distributed the questionnaire at different times and occasions to avoid time-specific biases.</li>
+                    <li>Used simple, clear language and avoided technical jargon.</li>
+                    <li>Provided multiple response options to avoid binary answers.</li>
+                </ul>
+                
+                <h3>Data Volume</h3>
+                <p>A total of 23 students completed the survey questionnaire, providing valid responses. This sample size is sufficient for an initial exploratory study and can reveal general trends, though we acknowledge that a larger sample might provide more reliable results.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="data-analysis" class="section">
+        <div class="container">
+            <h2><i class="fas fa-chart-bar"></i> Data Analysis</h2>
+            
+            <div class="chart-container">
+                <h3><i class="fas fa-book"></i> Homework Time (Normal Distribution)</h3>
+                <p>How many hours per day, on average, do you spend on homework?</p>
+                <div class="chart-wrapper">
+                    <canvas id="homeworkChart"></canvas>
+                </div>
+                <div class="chart-description">
+                    <p><strong>Summary Statistics (Displayed as Normal Distribution Curve):</strong></p>
+                    <ul>
+                        <li>Mean: Approximately 1.56 hours</li>
+                        <li>Median: Approximately 1.42 hours</li>
+                        <li>Mode: 1-2 hours (65.2% of students)</li>
+                        <li>Standard Deviation: Approximately 0.85 hours</li>
+                        <li>Data distribution: Right-skewed (majority of students concentrated in shorter time ranges)</li>
+                    </ul>
+                    <p>The majority of students (approximately 65.2%) spend 1-2 hours per day on homework, 17.4% of students spend less than 1 hour, 13% spend 3-4 hours, and very few spend more than 4 hours.</p>
+                </div>
+            </div>
+            
+            <div class="chart-container">
+                <h3><i class="fas fa-mobile-alt"></i> Social Media Time</h3>
+                <p>How many hours per day, on average, do you spend on social media?</p>
+                <div class="chart-wrapper">
+                    <canvas id="socialMediaChart"></canvas>
+                </div>
+                <div class="chart-description">
+                    <p><strong>Summary Statistics:</strong></p>
+                    <ul>
+                        <li>Mean: Approximately 2.11 hours</li>
+                        <li>Median: Approximately 1.86 hours</li>
+                        <li>Mode: 1-2 hours (34.8% of students)</li>
+                        <li>Standard Deviation: Approximately 1.65 hours</li>
+                        <li>Data distribution: Relatively symmetric, but slightly skewed toward longer durations</li>
+                    </ul>
+                    <p>30.4% of students spend 3-4 hours per day on social media, 34.8% spend 1-2 hours, 21.7% spend less than 1 hour, and 13% selected "other."</p>
+                </div>
+            </div>
+            
+            <div class="chart-container">
+                <h3><i class="fas fa-laptop-house"></i> Social Media Use While Doing Homework</h3>
+                <p>Do you use social media while doing homework?</p>
+                <div class="chart-wrapper">
+                    <canvas id="multitaskingChart"></canvas>
+                </div>
+                <div class="chart-description">
+                    <p><strong>Statistical Analysis:</strong></p>
+                    <ul>
+                        <li>Mean: Approximately 1.48 (on a scale where 0=Never, 1=Rarely, 2=Sometimes, 3=Always)</li>
+                        <li>Median: Approximately 1.64</li>
+                        <li>Mode: Sometimes (43.5%)</li>
+                        <li>Standard Deviation: Approximately 0.83</li>
+                        <li>Responses skewed toward frequent use side ("Sometimes" + "Always" account for 52.2%)</li>
+                    </ul>
+                    <p>43.5% of students sometimes use social media while doing homework, 34.8% rarely do so, 13% never do so, and 8.7% always do so.</p>
+                </div>
+            </div>
+            
+            <div class="chart-container">
+                <h3><i class="fas fa-hourglass-half"></i> Social Media Before Homework</h3>
+                <p>How many minutes do you spend on social media before starting your homework?</p>
+                <div class="chart-wrapper">
+                    <canvas id="procrastinationChart"></canvas>
+                </div>
+                <div class="chart-description">
+                    <p><strong>Summary Statistics:</strong></p>
+                    <ul>
+                        <li>Mean: Approximately 29.7 minutes</li>
+                        <li>Median: Approximately 24.8 minutes</li>
+                        <li>Mode: 16-30 minutes (39.1% of students)</li>
+                        <li>Standard Deviation: Approximately 21.9 minutes</li>
+                        <li>Data distribution: Slightly right-skewed, with most students concentrated in medium-short time ranges</li>
+                    </ul>
+                    <p>39.1% of students spend 16-30 minutes on social media before starting homework, 26.1% spend 0-15 minutes, 21.7% spend 31-60 minutes, and 13% spend more than 60 minutes.</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3><i class="fas fa-check-square"></i> Potential Bias Analysis</h3>
+                <p>In analyzing our data, we identified several potential biases:</p>
+                <ul>
+                    <li><strong>Self-reporting bias</strong>: Students may have underestimated their social media usage time, as the reported distribution is relatively uniform while actual usage might be longer.</li>
+                    <li><strong>Sample bias</strong>: The sample size of 23 students is relatively small, limiting the statistical significance of inferences.</li>
+                    <li><strong>Category width bias</strong>: Using ranges (such as "1-2 hours") rather than precise times might result in loss of precision.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="key-insights" class="section bg-light">
+        <div class="container">
+            <h2><i class="fas fa-lightbulb"></i> Key Insights</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <h3><i class="fas fa-balance-scale"></i> Time Imbalance</h3>
+                    <p>According to our data analysis, 30.4% of students spend 3-4 hours on social media, while only 13% spend equivalent time on homework. This indicates that most students spend more time on social media than on homework, demonstrating an imbalance in time allocation.</p>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-tasks"></i> Multitasking Habits</h3>
+                    <p>43.5% of students report "sometimes" using social media while doing homework, plus another 8.7% who "always" do so, meaning over half of students frequently divide their attention. According to cognitive science research, this multitasking behavior can significantly reduce learning focus and efficiency.</p>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-clock"></i> Procrastination Trend</h3>
+                    <p>The data shows that 34.7% of students spend over 30 minutes on social media before starting homework (21.7% spend 31-60 minutes, 13% spend 60+ minutes). This pattern of delaying the start of study can lead to procrastination habits and reduce effective time available for actual learning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="conclusions" class="section">
+        <div class="container">
+            <h2><i class="fas fa-clipboard-check"></i> Conclusions and Presentation</h2>
+            <div class="card">
+                <h3>Addressing the Research Question</h3>
+                <p>In response to our research question, "<em>How does social media usage affect students' time management and efficiency in completing homework?</em>", we found:</p>
+                <ol>
+                    <li><strong>Social media use indeed has a negative impact on homework time management.</strong> The data clearly shows that most students (52.2%) use social media while doing homework, directly affecting learning focus.</li>
+                    <li><strong>There is a clear imbalance in time allocation.</strong> Over 30% of students spend 3-4 hours on social media, while only 13% invest the same amount of time in homework.</li>
+                    <li><strong>Pre-homework social media use likely contributes to procrastination behavior.</strong> More than one-third of students spend over 30 minutes on social media before starting homework.</li>
+                </ol>
+                
+                <h3>Evidence-Supported Conclusions</h3>
+                <ul>
+                    <li>Our data strongly suggests that students face significant challenges in managing social media and homework time, with multitasking being commonplace.</li>
+                    <li>Statistical analysis indicates a correlation between social media use and homework behavior, manifested as imbalanced time allocation and divided attention.</li>
+                    <li>Based on data distribution and proportion analysis, we believe educational interventions are needed to help students establish healthier digital habits.</li>
+                </ul>
+                
+                <h3>Study Limitations</h3>
+                <ul>
+                    <li>The sample size (n=23) is relatively small, limiting the breadth of statistical inferences.</li>
+                    <li>Self-reported data may contain biases, with students potentially underestimating social media usage time.</li>
+                    <li>Our study establishes correlation but is insufficient to prove causation.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Student Time Management Survey Project | Learning Habits and Digital Life Balance</p>
+        </div>
+    </footer>
+
+    <script src="scripts.js?v=1.2"></script>
+</body>
+</html>
